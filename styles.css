@@ -276,7 +276,7 @@ h2 {
   margin-left: calc(var(--at) * 1%);
   transform: translateX(-50%);
 }
-.axis span:first-child { transform: none; }
+.axis span[style="--at: 0"] { transform: none; }
 
 /* Selected work */
 
