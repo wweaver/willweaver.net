@@ -79,7 +79,7 @@
         <h3>Find a Cruise and the App Router</h3>
         <p class="when">2025–2026<span class="org">Tripadvisor</span></p>
         <ul class="layers" aria-label="What I built"><li>API</li><li>UI</li></ul>
-        <p>Find a Cruise is the cruise search page on Cruise Critic, Tripadvisor’s cruise site, and its <strong>largest source of revenue</strong>. Led its rewrite on React Server Components and its 2025 rollout to all traffic, then led the rest of the site’s App Router migration: moving the remaining pages and <strong>34 API endpoints</strong>, including the Auth0 login flow, and taking the site off Chakra UI onto Tailwind.</p>
+        <p>Find a Cruise is the cruise search page on Cruise Critic, Tripadvisor’s cruise site, and its <strong>largest source of revenue</strong>. Led its rewrite on React Server Components and its 2025 rollout to all traffic, then led the rest of the site’s App Router migration: moving the remaining pages and <strong>34 API endpoints</strong>, including the Auth0 login flow, and taking the site off Chakra UI onto Tailwind. Along the way, moved pages onto the Storyblok headless CMS, including the whole About Us section and the Find a Cruise page structure, and built reusable widgets, ad layouts and SEO content for aggregate pages that the editorial team places across templates.</p>
       </article>
 
       <article class="project">
@@ -100,14 +100,14 @@
         <h3>The federated GraphQL platform</h3>
         <p class="when">2020–2026<span class="org">Tripadvisor</span></p>
         <ul class="layers" aria-label="What I built"><li>Database</li><li>API</li><li>Infrastructure</li></ul>
-        <p>Designed and owned core subgraphs of the Apollo Federation platform behind Cruise Critic, on AWS Lambda, and ran its AWS footprint, from API Gateway and Cognito to SES, OpenSearch and ECS job servers. It carried the Partner Portal Deals backend and IMS, the identity service behind the move from ExactTarget to Braze. Later consolidated the graph on WunderGraph Cosmo and retired <strong>six legacy subgraphs</strong>.</p>
+        <p>Designed and owned core subgraphs of the Apollo Federation platform behind Cruise Critic, on AWS Lambda, and ran its AWS footprint, from API Gateway and Cognito to SES, OpenSearch and ECS job servers. It carried the Partner Portal Deals backend and IMS, the identity service behind the move from ExactTarget to Braze, with Elasticsearch as its primary data store. Later consolidated the graph on WunderGraph Cosmo and retired <strong>six legacy subgraphs</strong>.</p>
       </article>
 
       <article class="project">
-        <h3>Meta-search pricing, tracking and billing</h3>
+        <h3>Meta-search pricing, the HipShip API and billing</h3>
         <p class="when">2014–2026<span class="org">Tripadvisor</span></p>
-        <ul class="layers" aria-label="What I built"><li>Database</li><li>Scheduled jobs</li><li>Monitoring</li></ul>
-        <p>Architected and ran the meta-search pricing pipeline for a decade, a major source of revenue: <strong>50+ partner feeds</strong> ingesting <strong>millions of prices a day</strong>, with parsers running as often as hourly and processing only what had changed. Also owned the click and conversion pixel, rebuilt site tracking as an event-driven pipeline with a queue, and designed the CPC billing for meta partners.</p>
+        <ul class="layers" aria-label="What I built"><li>Database</li><li>API</li><li>Scheduled jobs</li><li>Monitoring</li></ul>
+        <p>Architected and ran the meta-search pricing pipeline for a decade, a major source of revenue: <strong>50+ partner feeds</strong> ingesting <strong>millions of prices a day</strong>, with parsers running as often as hourly and processing only what had changed. Designed the HipShip API and moved it onto Elasticsearch; it powers Find a Cruise, Smart Deals and the Cruises section of Tripadvisor.com. Also owned the click and conversion pixel, rebuilt site tracking as an event-driven pipeline with a queue, and designed the CPC billing for meta partners.</p>
       </article>
 
       <article class="project">
@@ -162,7 +162,7 @@
     <section id="how-i-work" class="how" aria-labelledby="how-heading">
       <h2 id="how-heading">How I work</h2>
       <p>I do my best work owning a hard problem from the first query to the last alert: a revenue-critical page, a migration nobody wants to touch, a pipeline that has to be right every night. I like working closely with a strong lead, co-leading projects and helping teammates along the way. In 2025–26 I was the most active contributor to our 16-app TypeScript monorepo, with <strong>1,000+ merged pull requests</strong>.</p>
-      <p>Leaving systems easier to change than I found them is why so much of my work has been upgrades: PHP 7 to 8.5 on the main platform, Next.js from 9.5 to 16 and from the Pages Router to the App Router, Jenkins to GitHub Actions, hand-managed AWS to audited Terraform.</p>
+      <p>Leaving systems easier to change than I found them is why so much of my work has been upgrades: PHP 7 to 8.5 on the main platform, keeping it off end-of-life releases with known security holes, Next.js from 9.5 to 16 and from the Pages Router to the App Router, Jenkins to GitHub Actions, hand-managed AWS to audited Terraform.</p>
       <p>AI coding agents have been part of every workday since 2025: Claude Code, Codex and Copilot, often several in parallel with Conductor, with CodeRabbit reviewing pull requests. At Tripadvisor I contributed to the agent instructions and skills our agents work from, maintained the team’s MCP server setup, and co-wrote the guardrails that keep agents from deploying, publishing or migrating production.</p>
     </section>
 
@@ -170,7 +170,7 @@
       <h2 id="tools-heading">Tools I use most</h2>
       <dl>
         <div><dt>Languages</dt><dd>TypeScript, JavaScript, PHP, Python, SQL, Terraform</dd></div>
-        <div><dt>Frontend</dt><dd>React, Next.js App Router and Server Components, React Router, Shopify Hydrogen, Tailwind CSS</dd></div>
+        <div><dt>Frontend</dt><dd>React, Next.js App Router and Server Components, React Router, Shopify Hydrogen, Tailwind CSS, Storyblok</dd></div>
         <div><dt>Backend and data</dt><dd>Node.js, GraphQL, Auth0, Prisma, Convex, Inngest, MySQL, PostgreSQL, Elasticsearch and OpenSearch, Redis</dd></div>
         <div><dt>Cloud and delivery</dt><dd>AWS (Lambda, API Gateway, S3, SES, SNS, Cognito, ECS), Serverless Framework and SST, Terraform, Vercel (Flags SDK, Edge Config), Turborepo, Docker, GitHub Actions, Datadog</dd></div>
         <div><dt>Testing</dt><dd>Playwright, Vitest, Jest, Checkly, PHPUnit</dd></div>
