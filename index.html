@@ -3,9 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Will Weaver, senior software engineer</title>
+  <title>Will Weaver, Senior Software Engineer</title>
   <meta name="description" content="Will Weaver is a full-stack engineer in Yardley, Pennsylvania with twelve years at Tripadvisor, owning features from end to end, from the schema to the UI, and shipping AI-powered features and AI-native engineering workflows.">
-  <meta property="og:title" content="Will Weaver, senior software engineer">
+  <meta property="og:title" content="Will Weaver, Senior Software Engineer">
+  <meta property="og:site_name" content="Will Weaver">
+  <meta property="og:locale" content="en_US">
   <meta property="og:description" content="Full-stack engineer with twelve years at Tripadvisor, owning features from end to end, from the schema to the UI, and shipping AI-powered features and AI-native engineering workflows.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://willweaver.net/">
@@ -14,6 +16,7 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Will Weaver, full-stack engineer. Available now for senior or staff full-stack roles.">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="author" content="Will Weaver">
   <link rel="canonical" href="https://willweaver.net/">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -22,19 +25,146 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Will Weaver",
-    "url": "https://willweaver.net/",
-    "jobTitle": "Senior full-stack engineer",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Yardley",
-      "addressRegion": "PA",
-      "addressCountry": "US"
-    },
-    "sameAs": [
-      "https://www.linkedin.com/in/will-weaver-sse/",
-      "https://github.com/wweaver"
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://willweaver.net/#website",
+        "url": "https://willweaver.net/",
+        "name": "Will Weaver",
+        "inLanguage": "en-US",
+        "publisher": {
+          "@id": "https://willweaver.net/#person"
+        }
+      },
+      {
+        "@type": "ProfilePage",
+        "@id": "https://willweaver.net/#profile",
+        "url": "https://willweaver.net/",
+        "name": "Will Weaver, Senior Software Engineer",
+        "isPartOf": {
+          "@id": "https://willweaver.net/#website"
+        },
+        "inLanguage": "en-US",
+        "dateModified": "2026-12-15",
+        "mainEntity": {
+          "@id": "https://willweaver.net/#person"
+        },
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": "https://willweaver.net/og-image.png",
+          "width": 1200,
+          "height": 630
+        },
+        "hasPart": {
+          "@type": "DigitalDocument",
+          "name": "Will Weaver résumé",
+          "url": "https://willweaver.net/resume.pdf",
+          "encodingFormat": "application/pdf"
+        }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://willweaver.net/#person",
+        "name": "Will Weaver",
+        "givenName": "William",
+        "familyName": "Weaver",
+        "alternateName": "William Weaver",
+        "url": "https://willweaver.net/",
+        "image": "https://willweaver.net/og-image.png",
+        "email": "mailto:willweaver@gmail.com",
+        "jobTitle": "Senior Software Engineer",
+        "description": "Full-stack engineer with twelve years at Tripadvisor's Cruise Critic, owning features from end to end, from the schema to the UI.",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Yardley",
+          "addressRegion": "PA",
+          "addressCountry": "US"
+        },
+        "alumniOf": [
+          {
+            "@type": "Organization",
+            "name": "Tripadvisor",
+            "url": "https://www.tripadvisor.com/"
+          },
+          {
+            "@type": "Organization",
+            "name": "Cruise Critic",
+            "url": "https://www.cruisecritic.com/"
+          },
+          {
+            "@type": "Organization",
+            "name": "AWeber",
+            "url": "https://www.aweber.com/"
+          },
+          {
+            "@type": "Organization",
+            "name": "Pet360"
+          },
+          {
+            "@type": "CollegeOrUniversity",
+            "@id": "https://www.wcupa.edu/#org",
+            "name": "West Chester University of Pennsylvania",
+            "url": "https://www.wcupa.edu/"
+          }
+        ],
+        "hasCredential": [
+          {
+            "@type": "EducationalOccupationalCredential",
+            "name": "Master of Science in Computer Science",
+            "credentialCategory": "degree",
+            "educationalLevel": "Master's degree",
+            "recognizedBy": {
+              "@id": "https://www.wcupa.edu/#org"
+            }
+          },
+          {
+            "@type": "EducationalOccupationalCredential",
+            "name": "Bachelor of Science in Computer Science",
+            "credentialCategory": "degree",
+            "educationalLevel": "Bachelor's degree",
+            "recognizedBy": {
+              "@id": "https://www.wcupa.edu/#org"
+            }
+          }
+        ],
+        "hasOccupation": {
+          "@type": "Occupation",
+          "name": "Senior Software Engineer",
+          "occupationalCategory": "15-1252.00 Software Developers",
+          "occupationLocation": {
+            "@type": "State",
+            "name": "Pennsylvania"
+          },
+          "skills": "Full-stack web development, React, Next.js, TypeScript, Node.js, GraphQL, AWS, API design, data pipelines, A/B testing, AI-assisted development"
+        },
+        "knowsAbout": [
+          "TypeScript",
+          "JavaScript",
+          "React",
+          "Next.js",
+          "React Server Components",
+          "Node.js",
+          "GraphQL",
+          "PHP",
+          "Python",
+          "SQL",
+          "AWS",
+          "Terraform",
+          "Elasticsearch",
+          "Storyblok",
+          "Headless CMS",
+          "API design",
+          "Data pipelines",
+          "A/B testing",
+          "Technical SEO",
+          "AI coding agents"
+        ],
+        "knowsLanguage": "en",
+        "sameAs": [
+          "https://www.linkedin.com/in/will-weaver-sse/",
+          "https://github.com/wweaver"
+        ]
+      }
     ]
   }
   </script>
