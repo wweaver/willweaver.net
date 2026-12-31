@@ -8,7 +8,7 @@
   <meta property="og:title" content="Will Weaver, Senior Software Engineer">
   <meta property="og:site_name" content="Will Weaver">
   <meta property="og:locale" content="en_US">
-  <meta property="og:description" content="Full-stack engineer with twelve years at Tripadvisor, owning features from end to end, from the schema to the UI, and shipping AI-powered features and AI-native engineering workflows.">
+  <meta property="og:description" content="Full-stack engineer with twelve years at Tripadvisor, owning features from end to end, from the schema to the UI, and using AI coding agents every day.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://willweaver.net/">
   <meta property="og:image" content="https://willweaver.net/og-image.png">
@@ -45,7 +45,7 @@
           "@id": "https://willweaver.net/#website"
         },
         "inLanguage": "en-US",
-        "dateModified": "2026-12-15T00:00:00-05:00",
+        "dateModified": "2026-12-30T00:00:00-05:00",
         "mainEntity": {
           "@id": "https://willweaver.net/#person"
         },
@@ -177,7 +177,7 @@
   <header class="intro wrap">
     <h1>Will Weaver</h1>
     <p class="lede">I’m a full-stack engineer who owns features from end to end: the schema, the API, the UI, the jobs that run overnight, and the alerts that tell me when something’s wrong.</p>
-    <p class="status"><span class="status-dot" aria-hidden="true"></span>Available now for senior or staff full-stack roles, especially on AI products and developer platforms</p>
+    <p class="status"><span class="status-dot" aria-hidden="true"></span>Available now for senior or staff full-stack roles, especially product features and the platforms behind them</p>
     <p class="where">Remote or hybrid around Philadelphia and Princeton · Based in Yardley, Pennsylvania</p>
     <nav class="links" aria-label="Contact and profiles">
       <a href="mailto:willweaver@gmail.com">willweaver@gmail.com</a>
@@ -210,7 +210,7 @@
         <h3>Find a Cruise and the App Router</h3>
         <p class="when">2025–2026<span class="org">Tripadvisor</span></p>
         <ul class="layers" aria-label="What I built"><li>API</li><li>UI</li></ul>
-        <p>Find a Cruise is the cruise search page on Cruise Critic, Tripadvisor’s cruise site, and its <strong>largest source of revenue</strong>. Led its rewrite on React Server Components and its 2025 rollout to all traffic, then led the rest of the site’s App Router migration: moving the remaining pages and <strong>34 API endpoints</strong>, including the Auth0 login flow, and taking the site off Chakra UI onto Tailwind. Along the way, moved pages onto the Storyblok headless CMS, including the whole About Us section and the Find a Cruise page structure, and built reusable widgets, ad layouts and SEO content for aggregate pages that the editorial team places across templates.</p>
+        <p>Find a Cruise is the cruise search page on Cruise Critic, Tripadvisor’s cruise site, and its <strong>largest source of revenue</strong>. Led its rewrite on React Server Components and its 2025 rollout to all traffic, and split up the frontend work so other engineers could take on the filters and parts of the GraphQL search. Then led the rest of the site’s App Router migration: moving the remaining pages and <strong>34 API endpoints</strong>, including the Auth0 login flow, and taking the site off Chakra UI onto Tailwind. Was a major contributor to the <strong>shared Storybook component library</strong> that pages are built from. Along the way, moved pages onto the Storyblok headless CMS, including the whole About Us section and the Find a Cruise page structure, and built reusable widgets, ad layouts and SEO content for aggregate pages that the editorial team places across templates.</p>
       </article>
 
       <article class="project">
@@ -294,19 +294,19 @@
       <h2 id="how-heading">How I work</h2>
       <p>I do my best work owning a hard problem from the first query to the last alert: a revenue-critical page, a migration nobody wants to touch, a pipeline that has to be right every night. At Tripadvisor I was one of four engineering leads who set technical direction with our engineering manager: we worked through the tradeoffs together, and depending on the decision, I was sometimes the one who brought it to the team and drove it. I also like co-leading projects and helping teammates along the way. In 2025–26 I was the most active contributor to our 16-app TypeScript monorepo, with <strong>1,000+ merged pull requests</strong>.</p>
       <p>Leaving systems easier to change than I found them is why so much of my work has been upgrades: PHP 7 to 8.5 on the main platform, keeping it off end-of-life releases with known security holes, Next.js from 9.5 to 16 and from the Pages Router to the App Router, Jenkins to GitHub Actions, hand-managed AWS to audited Terraform.</p>
-      <p>AI coding agents have been part of every workday since 2025: Claude Code, Codex and Copilot, often several in parallel with Conductor, with CodeRabbit reviewing pull requests. At Tripadvisor I contributed to the agent instructions and skills our agents work from, maintained the team’s MCP server setup, and co-wrote the guardrails that keep agents from deploying, publishing or migrating production.</p>
+      <p>AI coding agents have been part of every workday since 2025: Claude Code, Codex and Copilot, often several in parallel with Conductor, with CodeRabbit reviewing pull requests. At Tripadvisor I contributed to the agent instructions and skills our agents work from, and co-wrote the guardrails that keep agents from deploying, publishing or migrating production.</p>
     </section>
 
     <section id="tools" class="tools" aria-labelledby="tools-heading">
       <h2 id="tools-heading">Tools I use most</h2>
       <dl>
         <div><dt>Languages</dt><dd>TypeScript, JavaScript, PHP, Python, SQL, Terraform</dd></div>
-        <div><dt>Frontend</dt><dd>React, Next.js App Router and Server Components, React Router, Shopify Hydrogen, Tailwind CSS, Storyblok</dd></div>
+        <div><dt>Frontend</dt><dd>React, Next.js App Router and Server Components, React Router, Shopify Hydrogen, Tailwind CSS, Storybook, Storyblok</dd></div>
         <div><dt>Backend and data</dt><dd>Node.js, GraphQL, Auth0, Prisma, Convex, Inngest, MySQL, PostgreSQL, Elasticsearch and OpenSearch, Redis</dd></div>
         <div><dt>Cloud and delivery</dt><dd>AWS (Lambda, API Gateway, S3, SES, SNS, Cognito, ECS), Serverless Framework and SST, Terraform, Vercel (Flags SDK, Edge Config), Turborepo, Docker, GitHub Actions, Datadog</dd></div>
         <div><dt>Testing</dt><dd>Playwright, Vitest, Jest, Checkly, PHPUnit</dd></div>
         <div><dt>Analytics</dt><dd>Google Tag Manager, Segment, Braze, Adobe Analytics, A/B testing with Vercel Flags</dd></div>
-        <div><dt>AI-assisted</dt><dd>Claude Code, OpenAI Codex, GitHub Copilot, CodeRabbit, Conductor, Model Context Protocol (MCP), agent instructions and skills, production guardrails for agents</dd></div>
+        <div><dt>AI-assisted</dt><dd>Claude Code, OpenAI Codex, GitHub Copilot, CodeRabbit, Conductor, agent instructions and skills, production guardrails for agents</dd></div>
       </dl>
     </section>
     </div>
